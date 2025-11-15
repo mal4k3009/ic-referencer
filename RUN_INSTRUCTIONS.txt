@@ -1,0 +1,50 @@
+HOW TO RUN THE APP IN ANDROID STUDIO EMULATOR
+==============================================
+
+STEP 1: Open Android Studio
+----------------------------
+- Launch Android Studio application
+
+STEP 2: Open the Project
+-------------------------
+- Click "Open" or "File > Open"
+- Navigate to: C:\Users\malak\Desktop\CODES\ANDROID STUDIO PROJECTS\FINAL IC DB
+- Click OK
+
+STEP 3: Wait for Gradle Sync
+-----------------------------
+- Android Studio will automatically sync the project
+- Wait for the sync to complete (shown in the bottom status bar)
+
+STEP 4: Select/Create an Emulator
+----------------------------------
+- Click the Device Manager icon (phone icon) in the top right toolbar
+- OR go to: Tools > Device Manager
+- If no emulator exists:
+  * Click "Create Device"
+  * Select a phone (e.g., Pixel 5)
+  * Select a system image (e.g., API 34 or 36)
+  * Click Finish
+
+STEP 5: Run the App
+-------------------
+- Select your emulator from the device dropdown (top toolbar)
+- Click the green "Run" button (▶) or press Shift+F10
+- The emulator will launch and the app will install automatically
+
+ALTERNATIVELY - Run from Terminal:
+-----------------------------------
+1. Make sure an emulator is running
+2. Run: ./gradlew installDebug
+
+FIXED ISSUES:
+-------------
+✓ Deprecated getParcelableExtra fixed - app won't crash when clicking ICs
+✓ Deprecated onBackPressed fixed
+✓ All 15 ICs with complete data implemented
+✓ Search functionality working
+✓ Share functionality working
+✓ Material Design UI with color scheme applied
+
+NOTE: Placeholder IC images are currently used. Replace with actual pin diagrams later.
+

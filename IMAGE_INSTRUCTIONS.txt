@@ -1,0 +1,36 @@
+IC PIN DIAGRAM IMAGES NEEDED
+================================
+
+The following pin diagram images need to be downloaded and placed in:
+app/src/main/res/drawable/
+
+Currently, placeholder XML drawables are being used. Replace them with actual PNG images.
+
+Image Names Required:
+- ic_555_timer.png (or .jpg/.webp)
+- ic_7805.png
+- ic_lm317.png
+- ic_741.png
+- ic_lm324.png
+- ic_7400.png
+- ic_7408.png
+- ic_7432.png
+- ic_7486.png
+- ic_4017.png
+- ic_7474.png
+- ic_74hc595.png
+- ic_lm35.png
+- ic_atmega328p.png
+- ic_8051.png
+
+Recommended Image Sources:
+1. Components101.com
+2. ElectroSchematics.com
+3. DatasheetCatalog.com
+4. ElectronicsHub.org
+
+Search Terms:
+"[IC_NAME] pin diagram" or "[IC_NAME] pinout"
+
+Note: After adding actual images, delete the corresponding .xml placeholder files.
+

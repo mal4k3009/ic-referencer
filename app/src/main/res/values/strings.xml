@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">IC Reference</string>
+    <string name="search_hint">Search ICs...</string>
+    <string name="no_results">No results found</string>
+    <string name="features_header">Features</string>
+    <string name="applications_header">Applications</string>
+    <string name="specifications_header">Specifications</string>
+    <string name="share">Share</string>
+    <string name="share_via">Share IC Info via</string>
+    <string name="category_label">Category: %s</string>
+</resources>
